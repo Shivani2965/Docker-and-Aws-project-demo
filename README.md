@@ -1,6 +1,7 @@
 # Docker & AWS – Full-Stack Application
 
 A full-stack web application built with React and Node.js, containerized using Docker and deployed on AWS using Amazon ECR, ECS Fargate, and an Application Load Balancer.
+A real-time, multi-user collaborative code editor that allows multiple users to edit code simultaneously in a shared workspace. Built with React, Monaco Editor, Node.js, Socket.IO and Yjs for real-time code synchronization, and deployed on AWS ECS Fargate using Docker.
 
 ## Live Demo
 
