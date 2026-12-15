@@ -157,7 +157,3 @@ Through this project, I gained practical experience with:
 - Managing AWS IAM permissions and security groups.
 - Troubleshooting deployment and connectivity issues.
 
----
-
-**Author:** Shivani  
-**GitHub:** [Shivani2965](https://github.com/Shivani2965)
